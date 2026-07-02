@@ -11,30 +11,30 @@
          <nav>
             <img src="../assets/trama.png " alt="logo">
             <ul>
-                <li><a href="#">Inicio</a></li>
-                <li><a href="./Pages/sobreMi.html">Sobre Mi</a></li>
-                <li><a href="./Pages/proyectos.html">Proyectos</a></li>
-                <li><a href="./Pages/contacto.html">Contacto</a></li>
+                <li><a href="/index.html">Inicio</a></li>
+                <li><a href="sobreMi.html">Sobre Mi</a></li>
+                <li><a href="proyectos.html">Proyectos</a></li>
+                <li><a href="#">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
         <h1>Contacto</h1>
+        <section>
+            <form action="/procesar-datos" method="POST">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
 
-        <form action="/procesar-datos" method="POST">
-            <label for="nombre">Nombre:</label>
-            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" placeholder="tu@email.com" required>
 
-            <label for="email">Correo electrónico:</label>
-            <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                <label for="texto">Consulta</label>
+                <input type="text" id="consulta" name="Consulta" placeholder="Escribe aquí tu consulta" required>
 
-            <label for="texto">Consulta</label>
-            <input type="text" id="consulta" name="Consulta" placeholder="Escribe aquí tu consulta" required>
-
-            <button type="submit">Enviar</button>
-            </form>
-
+                <button type="submit">Enviar</button>
+                </form>
+        </section>
     </main>
 
      <footer>
